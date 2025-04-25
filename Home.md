@@ -4,13 +4,13 @@
 
 <h3>
   Features:
+</h3>
 
   * [Custom themes](#examples-of-themes)
   * Integration with other mods.
   * Profiles saving that you can use later.
   * Locale-based time (ex. 01:37 PM or 13:37), depending on your system settings.
   * Indicating if character you're inspecting, disconnected or leaved.
-</h3>
 
 <details>
   
