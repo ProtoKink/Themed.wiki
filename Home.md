@@ -100,5 +100,5 @@
     
 </details>
 
+> Thousands thanks to Toy for the mod logo!<br>
 > Huge thanks to Ellena, weboos and Jamie for support!
-> Thousands thanks to Toy for the mod logo!
