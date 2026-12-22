@@ -35,14 +35,14 @@
 
 <figure>
   
-  <img src="https://github.com/dDeepLb/Themed-BC/assets/71733861/baa87897-37af-4d32-97c4-012c09823697" alt="Default theme" title="Default theme"/>
+  <img alt="image" src="https://github.com/user-attachments/assets/5973e257-fb8b-44aa-8dec-0c7407a8cb4d" />
   <figcaption>Default theme</figcaption>
   
 </figure>
 
 <figure>
   
-  <img src="https://github.com/dDeepLb/Themed-BC/assets/71733861/6669a58d-b346-4f9a-a81c-e719b8c5467d" alt="Author's theme" title="Author's theme"/>
+  <img alt="image" src="https://github.com/user-attachments/assets/a3d40dda-9a00-4782-b57a-eace1732b431" />
   <figcaption>Author's theme</figcaption>
 
 
